@@ -1,0 +1,57 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #3937FA;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+
+}
+
+.input {
+    outline: none;
+    padding: 30px;
+    background-color: #3937FA;
+    border: none;
+    color: #fff;
+    font-size: 30px;
+}
+
+.weather-icon {
+    width: 150px;
+    padding: 0 10px;
+}
+
+.temp-f {
+    padding: 20px;
+    font-size: 40px;
+    color: #fff;
+}
+
+.temp {
+    padding: 20px;
+    font-size: 30px;
+    color: #fff;
+}
+
+.para {
+    position: fixed;
+    bottom: 80px;
+    color: #fff;
+}
+
+.weather-info {
+    display: flex;
+    gap: 50px;
+    margin: 50px;
+
+}
